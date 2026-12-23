@@ -4,7 +4,7 @@ title: "CAGE: Covariate-Adjusted Gap Estimation for vehicle and pedestrian detec
 version: 1.0.0
 date-released: 2026-12-19
 license: MIT
-repository-code: "https://github.com/GITHUB-USERNAME/cage-av-detection"
+repository-code: "https://github.com/rakibaalaam/cage-av-detection"
 authors:
   - family-names: Alam
     given-names: Rakibul

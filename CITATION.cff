@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "CAGE: Covariate-Adjusted Gap Estimation for vehicle and pedestrian detection in adverse conditions"
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/GITHUB-USERNAME/cage-av-detection"
+authors:
+  - family-names: Alam
+    given-names: Rakibul
+    affiliation: "Faculty of Information Science and Technology, Multimedia University, Malaysia"
+  - family-names: Sayeed
+    given-names: Md. Shohel
+    affiliation: "Faculty of Information Science and Technology, Multimedia University, Malaysia"
+  - family-names: Abdul Razak
+    given-names: Siti Fatimah Binti
+    affiliation: "Faculty of Information Science and Technology, Multimedia University, Malaysia"
+keywords:
+  - autonomous driving
+  - object detection
+  - adverse weather
+  - Oaxaca-Blinder decomposition
+  - synthetic data

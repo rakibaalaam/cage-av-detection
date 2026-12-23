@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Monte-Carlo validation on real BDD100K object covariates with simulated detection outcomes of known decomposition: bias and RMSE of the estimated residual (recall points). RW Oaxaca–Blinder (reweighting + weighted regression adjustment) is the primary estimator.}
+\label{tab:Tab06_estimator_validation}
+\begin{tabular}{llrrrr}
+\toprule
+scenario & estimator & bias & rmse & sd & truth\_residual \\
+\midrule
+A: constant residual & CEM / Kitagawa & 0.007 & 0.012 & 0.009 & 0.099 \\
+A: constant residual & DR (logistic) & 0.000 & 0.010 & 0.010 & 0.099 \\
+A: constant residual & IPW (DFL) & -0.003 & 0.010 & 0.010 & 0.099 \\
+A: constant residual & Naive (raw gap) & -0.061 & 0.061 & 0.009 & 0.099 \\
+A: constant residual & RW Oaxaca–Blinder & 0.001 & 0.010 & 0.010 & 0.099 \\
+B: heterogeneous residual + unmodelled interaction & CEM / Kitagawa & 0.012 & 0.016 & 0.010 & 0.126 \\
+B: heterogeneous residual + unmodelled interaction & DR (logistic) & -0.001 & 0.011 & 0.011 & 0.126 \\
+B: heterogeneous residual + unmodelled interaction & IPW (DFL) & -0.005 & 0.012 & 0.011 & 0.126 \\
+B: heterogeneous residual + unmodelled interaction & Naive (raw gap) & -0.027 & 0.029 & 0.010 & 0.126 \\
+B: heterogeneous residual + unmodelled interaction & RW Oaxaca–Blinder & -0.000 & 0.011 & 0.011 & 0.126 \\
+\bottomrule
+\end{tabular}
+\end{table}

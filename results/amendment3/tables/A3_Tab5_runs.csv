@@ -1,0 +1,10 @@
+run,train_hours,resumes,tau
+SYNAUG_yolo11n_s0,0.857,0,0.3172
+SYNAUG_yolo11n_s1,0.857,0,0.3205
+SYNAUG_yolo11n_s2,0.899,0,0.3102
+SYNAUG_yolov10n_s0,0.994,0,0.3331
+SYNAUG_yolov10n_s1,0.907,1,0.3244
+SYNAUG_yolov10n_s2,0.938,0,0.3383
+SYNAUG_yolo11s_s0,0.956,0,0.3375
+SYNAUG_yolo11s_s1,1.01,0,0.322
+SYNAUG_yolo11s_s2,0.991,1,0.3027

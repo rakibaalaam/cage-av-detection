@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Validity of synthetic benchmarks: Spearman correlation across trained models between synthetic recall drops (same objects) and real raw gaps / CAGE residuals, mean drops per regime (recall points), and benchmark optimism of the synthetic-twin regime.}
+\label{tab:Tab13_synthetic_validity}
+\begin{tabular}{llrrrrrrrrrrr}
+\toprule
+cell & group & n\_models & ρ(twin drop, real residual) & ρ(twin drop, real raw gap) & ρ(generic drop, real residual) & twin drop CLEAR & residual CLEAR & twin drop SYN & residual SYN & twin drop BAL & residual BAL & SYN gain (twin) − SYN gain (real) \\
+\midrule
+day-rain & person & 27 & 0.186 & 0.116 & 0.335 & 10.363 & 4.601 & 5.248 & 2.471 & 9.068 & 0.776 & 2.984 \\
+day-rain & vehicle & 27 & 0.192 & 0.335 & 0.360 & 10.194 & 4.841 & 4.543 & 3.588 & 9.340 & 2.388 & 4.398 \\
+day-snow & person & 27 & 0.100 & 0.046 & 0.029 & 12.086 & 1.145 & 7.278 & 0.190 & 10.443 & -5.601 & 3.852 \\
+day-snow & vehicle & 27 & -0.227 & -0.120 & -0.297 & 9.220 & 3.154 & 3.501 & 3.380 & 8.293 & 1.866 & 5.946 \\
+dusk-clear & person & 27 & -0.053 & -0.032 & 0.180 & 12.179 & 6.583 & 4.808 & 5.511 & 11.619 & 2.804 & 6.300 \\
+dusk-clear & vehicle & 27 & -0.085 & -0.064 & 0.350 & 6.586 & 3.114 & 3.201 & 2.210 & 6.735 & 0.854 & 2.480 \\
+night-clear & person & 27 & 0.293 & 0.255 & 0.385 & 33.974 & 16.766 & 19.858 & 13.572 & 30.515 & 7.648 & 10.922 \\
+night-clear & vehicle & 27 & 0.222 & 0.231 & 0.438 & 36.792 & 23.238 & 14.298 & 18.875 & 34.454 & 11.013 & 18.131 \\
+night-rain & person & 27 & 0.289 & 0.267 & 0.311 & 34.295 & 22.865 & 22.783 & 19.793 & 30.435 & 13.105 & 8.440 \\
+night-rain & vehicle & 27 & 0.388 & 0.416 & 0.408 & 45.181 & 31.859 & 18.500 & 25.609 & 40.896 & 15.412 & 20.431 \\
+night-snow & person & 27 & 0.339 & 0.324 & 0.345 & 34.468 & 18.449 & 23.210 & 13.053 & 30.903 & 4.200 & 5.862 \\
+night-snow & vehicle & 27 & 0.427 & 0.453 & 0.393 & 48.452 & 24.438 & 19.835 & 21.061 & 42.092 & 10.812 & 25.240 \\
+\bottomrule
+\end{tabular}
+\end{table}

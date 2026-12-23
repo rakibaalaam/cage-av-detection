@@ -1,0 +1,31 @@
+setting,value
+imgsz,640
+optimizer,AdamW
+lr0,0.00125
+momentum,0.9
+weight_decay,0.0005
+warmup_epochs,2
+cos_lr,False
+close_mosaic,5
+patience,0
+mosaic,1.0
+mixup,0.0
+hsv_h,0.015
+hsv_s,0.7
+hsv_v,0.4
+fliplr,0.5
+amp,True
+deterministic,True
+workers,2
+cache,False
+plots,True
+val,True
+epochs,30
+batch,16
+n_train_images,6000
+n_dev_images,1000
+seeds,"[0, 1, 2]"
+init,COCO-pretrained
+ultralytics,8.4.236
+torch,2.14.1+cu130
+gpu,Tesla T4

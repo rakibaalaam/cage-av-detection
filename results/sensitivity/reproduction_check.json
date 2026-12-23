@@ -1,0 +1,35 @@
+{
+  "note": "max |difference| between this recomputation and the frozen amendment-3 results on Drive (recall proportions; contrasts in proportions, p-values as is), rows compared",
+  "early_check_composition_person_night_clear": [
+    4.440892098500626e-16,
+    36
+  ],
+  "per_run_point_estimates": [
+    5.537237335317968e-15,
+    432
+  ],
+  "per_run_bootstrap_CIs": [
+    0.0003766900870478783,
+    432
+  ],
+  "regime_level": [
+    1.847176550127949e-05,
+    144
+  ],
+  "contrasts_paper": [
+    5.212572393700765e-05,
+    108
+  ],
+  "contrasts_amendment3": [
+    6.152806763215501e-05,
+    108
+  ],
+  "levelling_paper": [
+    4.149322203200051e-06,
+    108
+  ],
+  "levelling_amendment3": [
+    4.670889455049565e-06,
+    108
+  ]
+}

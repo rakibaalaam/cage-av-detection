@@ -1,0 +1,15 @@
+# Versions of the confirmatory (PAPER) run, from results/environment_history.json.
+# On Google Colab the notebook installs what it needs itself (cell 1.3).
+ultralytics==8.4.236
+torch==2.14.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.16.3
+opencv-python==4.14.0
+numba>=0.58
+ijson>=3.2
+kagglehub>=0.3.0
+pycocotools>=2.0.7
+openvino>=2024.0.0
+matplotlib

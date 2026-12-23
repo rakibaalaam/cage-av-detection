@@ -1,0 +1,30 @@
+[
+  {
+    "profile": "PAPER",
+    "notebook": "post hoc sensitivity analyses",
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "time_utc": "2026-12-23 11:18:24",
+    "sklearn": "1.7.2",
+    "scipy": "1.15.3",
+    "pyarrow": "25.0.1",
+    "ram_gb": 31.7,
+    "cpu_count": 12
+  },
+  {
+    "profile": "PAPER",
+    "notebook": "post hoc sensitivity analyses",
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "time_utc": "2026-12-23 11:20:45",
+    "sklearn": "1.7.2",
+    "scipy": "1.15.3",
+    "pyarrow": "25.0.1",
+    "ram_gb": 31.7,
+    "cpu_count": 12
+  }
+]

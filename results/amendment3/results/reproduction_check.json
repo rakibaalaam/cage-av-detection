@@ -1,0 +1,15 @@
+{
+  "note": "max |difference| between this recomputation and the frozen PAPER results (recall proportions, or points where named), rows compared",
+  "per_run_point_estimates": [
+    7.813194535799539e-15,
+    1944
+  ],
+  "per_run_bootstrap_CIs": [
+    7.93809462606987e-15,
+    1944
+  ],
+  "regime_level": [
+    2.498001805406602e-16,
+    108
+  ]
+}

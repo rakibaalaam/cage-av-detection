@@ -1,0 +1,18 @@
+# model weights, datasets and caches (kept on Google Drive, not in git)
+*.pt
+*.pth
+*.onnx
+*.engine
+*_openvino_model/
+*.pkl
+datasets/
+data/
+runs/
+# never commit credentials
+kaggle.json
+.env
+# editor and OS files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db

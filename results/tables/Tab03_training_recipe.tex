@@ -1,0 +1,40 @@
+\begin{table}
+\caption{Fixed training recipe shared by every run (compute-matched design).}
+\label{tab:Tab03_training_recipe}
+\begin{tabular}{ll}
+\toprule
+setting & value \\
+\midrule
+imgsz & 640 \\
+optimizer & AdamW \\
+lr0 & 0.00125 \\
+momentum & 0.9 \\
+weight\_decay & 0.0005 \\
+warmup\_epochs & 2 \\
+cos\_lr & False \\
+close\_mosaic & 5 \\
+patience & 0 \\
+mosaic & 1.0 \\
+mixup & 0.0 \\
+hsv\_h & 0.015 \\
+hsv\_s & 0.7 \\
+hsv\_v & 0.4 \\
+fliplr & 0.5 \\
+amp & True \\
+deterministic & True \\
+workers & 2 \\
+cache & False \\
+plots & True \\
+val & True \\
+epochs & 30 \\
+batch & 16 \\
+n\_train\_images & 6000 \\
+n\_dev\_images & 1000 \\
+seeds & [0, 1, 2] \\
+init & COCO-pretrained \\
+ultralytics & 8.4.236 \\
+torch & 2.14.1+cu130 \\
+gpu & Tesla T4 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,46 @@
+\begin{table}
+\caption{Where the residual change between regimes comes from (recall points, primary cells). Δresidual = Δ day-clear recall (reweighted to the adverse cell's object mix) − Δ adverse recall, exactly. A gap that shrinks because day-clear recall falls is levelling down; a gap that shrinks because adverse recall rises is levelling up. levelling-down % = share of Δresidual due to the day-clear side (shown when the Tab10 CI excludes 0). 95% CIs and p as in Tab10 (test images and seeds random); Holm per model over the 12 adverse-recall tests. Post-hoc analysis added after the confirmatory run; it does not change any pre-specified test.}
+\label{tab:Tab10c_gap_change_sources}
+\begin{tabular}{llllrllrr}
+\toprule
+model & group & cell & contrast & Δresidual & Δ day-clear recall (reweighted) & Δ adverse recall & p\_holm (adverse) & levelling-down \% \\
+\midrule
+yolo11n & person & night-clear & SYN − CLEAR & -3.000 & -7.4 [-9.1, -5.7] & -4.5 [-6.0, -2.9] & 0.000 & 250.000 \\
+yolo11n & person & night-clear & BAL − CLEAR & -9.800 & -3.9 [-6.7, -1.1] & +6.0 [+3.3, +8.6] & 0.006 & 39.000 \\
+yolo11n & person & night-clear & BAL − SYN & -6.900 & +3.5 [+0.8, +6.3] & +10.4 [+7.7, +13.1] & 0.000 & -51.000 \\
+yolo11n & person & night-rain & SYN − CLEAR & -4.100 & -6.9 [-8.7, -5.1] & -2.8 [-6.6, +1.1] & 0.289 & NaN \\
+yolo11n & person & night-rain & BAL − CLEAR & -11.000 & -3.2 [-5.8, -0.6] & +7.8 [+3.5, +12.1] & 0.006 & 29.000 \\
+yolo11n & person & night-rain & BAL − SYN & -6.900 & +3.7 [+1.1, +6.2] & +10.6 [+6.6, +14.5] & 0.000 & -53.000 \\
+yolo11n & vehicle & night-clear & SYN − CLEAR & -4.500 & -4.6 [-5.6, -3.5] & -0.1 [-2.7, +2.6] & 0.924 & 102.000 \\
+yolo11n & vehicle & night-clear & BAL − CLEAR & -12.100 & -2.4 [-4.2, -0.6] & +9.6 [+8.0, +11.3] & 0.000 & 20.000 \\
+yolo11n & vehicle & night-clear & BAL − SYN & -7.600 & +2.1 [+0.3, +4.0] & +9.7 [+7.1, +12.4] & 0.006 & -28.000 \\
+yolo11n & vehicle & night-rain & SYN − CLEAR & -6.500 & -4.2 [-5.1, -3.2] & +2.4 [+0.6, +4.1] & 0.041 & 64.000 \\
+yolo11n & vehicle & night-rain & BAL − CLEAR & -16.700 & -2.2 [-3.8, -0.6] & +14.5 [+12.6, +16.5] & 0.000 & 13.000 \\
+yolo11n & vehicle & night-rain & BAL − SYN & -10.200 & +2.0 [+0.3, +3.6] & +12.2 [+10.1, +14.2] & 0.000 & -19.000 \\
+yolov10n & person & night-clear & SYN − CLEAR & -4.200 & -6.9 [-10.5, -3.3] & -2.7 [-6.6, +1.3] & 0.302 & 163.000 \\
+yolov10n & person & night-clear & BAL − CLEAR & -7.900 & -4.5 [-5.5, -3.6] & +3.4 [+1.0, +5.8] & 0.075 & 57.000 \\
+yolov10n & person & night-clear & BAL − SYN & -3.700 & +2.4 [-1.4, +6.1] & +6.1 [+2.2, +10.0] & 0.075 & -64.000 \\
+yolov10n & person & night-rain & SYN − CLEAR & -3.800 & -7.0 [-10.3, -3.7] & -3.2 [-7.5, +1.1] & 0.302 & NaN \\
+yolov10n & person & night-rain & BAL − CLEAR & -8.100 & -4.4 [-5.6, -3.2] & +3.6 [-0.8, +8.0] & 0.302 & 55.000 \\
+yolov10n & person & night-rain & BAL − SYN & -4.300 & +2.5 [-0.8, +5.9] & +6.8 [+3.0, +10.6] & 0.005 & -60.000 \\
+yolov10n & vehicle & night-clear & SYN − CLEAR & -4.800 & -3.2 [-5.3, -1.1] & +1.6 [-0.2, +3.5] & 0.293 & 66.000 \\
+yolov10n & vehicle & night-clear & BAL − CLEAR & -12.700 & -3.1 [-5.1, -1.1] & +9.6 [+7.2, +12.0] & 0.003 & 24.000 \\
+yolov10n & vehicle & night-clear & BAL − SYN & -7.900 & +0.1 [-2.2, +2.4] & +8.0 [+5.6, +10.3] & 0.005 & -1.000 \\
+yolov10n & vehicle & night-rain & SYN − CLEAR & -6.300 & -2.9 [-4.7, -1.0] & +3.4 [+1.2, +5.6] & 0.046 & 46.000 \\
+yolov10n & vehicle & night-rain & BAL − CLEAR & -16.300 & -2.9 [-4.7, -1.1] & +13.5 [+11.1, +15.8] & 0.000 & 18.000 \\
+yolov10n & vehicle & night-rain & BAL − SYN & -10.100 & -0.0 [-2.0, +2.0] & +10.0 [+8.0, +12.1] & 0.000 & 0.000 \\
+yolo11s & person & night-clear & SYN − CLEAR & -2.400 & -6.2 [-9.3, -3.2] & -3.9 [-10.5, +2.8] & 0.318 & NaN \\
+yolo11s & person & night-clear & BAL − CLEAR & -9.600 & -4.0 [-5.5, -2.5] & +5.6 [+2.5, +8.6] & 0.028 & 42.000 \\
+yolo11s & person & night-clear & BAL − SYN & -7.200 & +2.2 [-0.7, +5.2] & +9.4 [+3.3, +15.5] & 0.066 & -31.000 \\
+yolo11s & person & night-rain & SYN − CLEAR & -1.300 & -5.9 [-8.4, -3.4] & -4.6 [-10.5, +1.3] & 0.318 & NaN \\
+yolo11s & person & night-rain & BAL − CLEAR & -10.200 & -3.6 [-5.5, -1.6] & +6.7 [+2.5, +10.9] & 0.017 & 35.000 \\
+yolo11s & person & night-rain & BAL − SYN & -8.900 & +2.3 [-0.3, +5.0] & +11.3 [+5.3, +17.2] & 0.017 & -26.000 \\
+yolo11s & vehicle & night-clear & SYN − CLEAR & -3.800 & -3.6 [-4.7, -2.5] & +0.2 [-3.5, +3.8] & 0.908 & 96.000 \\
+yolo11s & vehicle & night-clear & BAL − CLEAR & -11.900 & -2.5 [-4.8, -0.2] & +9.4 [+6.3, +12.5] & 0.008 & 21.000 \\
+yolo11s & vehicle & night-clear & BAL − SYN & -8.100 & +1.1 [-1.4, +3.7] & +9.2 [+5.6, +12.8] & 0.017 & -14.000 \\
+yolo11s & vehicle & night-rain & SYN − CLEAR & -6.000 & -3.3 [-4.2, -2.3] & +2.7 [+0.7, +4.7] & 0.066 & 55.000 \\
+yolo11s & vehicle & night-rain & BAL − CLEAR & -16.300 & -2.2 [-4.3, -0.2] & +14.0 [+11.8, +16.2] & 0.000 & 14.000 \\
+yolo11s & vehicle & night-rain & BAL − SYN & -10.300 & +1.0 [-1.3, +3.3] & +11.4 [+8.9, +13.8] & 0.000 & -10.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

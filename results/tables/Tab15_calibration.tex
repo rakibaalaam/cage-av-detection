@@ -1,0 +1,73 @@
+\begin{table}
+\caption{Calibration at the dev-selected operating point by condition: D-ECE and localisation-aware LaECE, before and after per-class Platt scaling fitted on dev (mean ± SD over seeds).}
+\label{tab:Tab15_calibration}
+\begin{tabular}{lllllll}
+\toprule
+model & regime & cell & D-ECE & LaECE & D-ECE (Platt) & LaECE (Platt) \\
+\midrule
+yolo11n & Real balanced & day-clear & 0.159 ± 0.002 & 0.053 ± 0.006 & 0.007 ± 0.001 & 0.143 ± 0.012 \\
+yolo11n & Real balanced & day-rain & 0.152 ± 0.003 & 0.070 ± 0.017 & 0.016 ± 0.001 & 0.143 ± 0.025 \\
+yolo11n & Real balanced & day-snow & 0.154 ± 0.003 & 0.099 ± 0.015 & 0.016 ± 0.002 & 0.182 ± 0.024 \\
+yolo11n & Real balanced & dusk-clear & 0.162 ± 0.002 & 0.063 ± 0.010 & 0.011 ± 0.003 & 0.129 ± 0.009 \\
+yolo11n & Real balanced & night-clear & 0.177 ± 0.004 & 0.055 ± 0.004 & 0.024 ± 0.005 & 0.145 ± 0.008 \\
+yolo11n & Real balanced & night-rain & 0.168 ± 0.008 & 0.095 ± 0.024 & 0.022 ± 0.005 & 0.188 ± 0.039 \\
+yolo11n & Real balanced & night-snow & 0.159 ± 0.002 & 0.137 ± 0.019 & 0.018 ± 0.007 & 0.227 ± 0.013 \\
+yolo11n & Clear-only & day-clear & 0.153 ± 0.007 & 0.057 ± 0.011 & 0.013 ± 0.002 & 0.133 ± 0.027 \\
+yolo11n & Clear-only & day-rain & 0.149 ± 0.006 & 0.060 ± 0.015 & 0.013 ± 0.005 & 0.139 ± 0.011 \\
+yolo11n & Clear-only & day-snow & 0.145 ± 0.009 & 0.095 ± 0.011 & 0.013 ± 0.006 & 0.164 ± 0.048 \\
+yolo11n & Clear-only & dusk-clear & 0.155 ± 0.007 & 0.060 ± 0.018 & 0.017 ± 0.001 & 0.139 ± 0.022 \\
+yolo11n & Clear-only & night-clear & 0.128 ± 0.007 & 0.099 ± 0.012 & 0.008 ± 0.001 & 0.176 ± 0.035 \\
+yolo11n & Clear-only & night-rain & 0.129 ± 0.003 & 0.141 ± 0.027 & 0.019 ± 0.006 & 0.192 ± 0.015 \\
+yolo11n & Clear-only & night-snow & 0.127 ± 0.004 & 0.158 ± 0.015 & 0.021 ± 0.005 & 0.234 ± 0.058 \\
+yolo11n & Synthetic twin & day-clear & 0.155 ± 0.002 & 0.054 ± 0.009 & 0.021 ± 0.001 & 0.131 ± 0.007 \\
+yolo11n & Synthetic twin & day-rain & 0.140 ± 0.003 & 0.091 ± 0.014 & 0.014 ± 0.002 & 0.203 ± 0.015 \\
+yolo11n & Synthetic twin & day-snow & 0.152 ± 0.005 & 0.087 ± 0.007 & 0.019 ± 0.005 & 0.166 ± 0.046 \\
+yolo11n & Synthetic twin & dusk-clear & 0.157 ± 0.003 & 0.090 ± 0.014 & 0.025 ± 0.003 & 0.192 ± 0.032 \\
+yolo11n & Synthetic twin & night-clear & 0.113 ± 0.002 & 0.118 ± 0.009 & 0.022 ± 0.004 & 0.206 ± 0.031 \\
+yolo11n & Synthetic twin & night-rain & 0.124 ± 0.012 & 0.142 ± 0.032 & 0.021 ± 0.008 & 0.236 ± 0.018 \\
+yolo11n & Synthetic twin & night-snow & 0.113 ± 0.006 & 0.161 ± 0.018 & 0.022 ± 0.005 & 0.231 ± 0.068 \\
+yolo11s & Real balanced & day-clear & 0.162 ± 0.001 & 0.056 ± 0.011 & 0.009 ± 0.001 & 0.138 ± 0.012 \\
+yolo11s & Real balanced & day-rain & 0.155 ± 0.005 & 0.073 ± 0.014 & 0.013 ± 0.001 & 0.137 ± 0.015 \\
+yolo11s & Real balanced & day-snow & 0.157 ± 0.003 & 0.088 ± 0.014 & 0.017 ± 0.002 & 0.158 ± 0.021 \\
+yolo11s & Real balanced & dusk-clear & 0.169 ± 0.003 & 0.056 ± 0.010 & 0.015 ± 0.001 & 0.130 ± 0.022 \\
+yolo11s & Real balanced & night-clear & 0.182 ± 0.006 & 0.075 ± 0.008 & 0.029 ± 0.005 & 0.162 ± 0.012 \\
+yolo11s & Real balanced & night-rain & 0.170 ± 0.004 & 0.087 ± 0.011 & 0.018 ± 0.004 & 0.163 ± 0.014 \\
+yolo11s & Real balanced & night-snow & 0.171 ± 0.004 & 0.114 ± 0.014 & 0.025 ± 0.003 & 0.180 ± 0.019 \\
+yolo11s & Clear-only & day-clear & 0.163 ± 0.004 & 0.050 ± 0.011 & 0.014 ± 0.002 & 0.131 ± 0.004 \\
+yolo11s & Clear-only & day-rain & 0.155 ± 0.010 & 0.067 ± 0.010 & 0.016 ± 0.008 & 0.156 ± 0.016 \\
+yolo11s & Clear-only & day-snow & 0.154 ± 0.002 & 0.088 ± 0.003 & 0.014 ± 0.006 & 0.148 ± 0.011 \\
+yolo11s & Clear-only & dusk-clear & 0.165 ± 0.005 & 0.073 ± 0.005 & 0.019 ± 0.004 & 0.149 ± 0.010 \\
+yolo11s & Clear-only & night-clear & 0.139 ± 0.003 & 0.098 ± 0.018 & 0.009 ± 0.000 & 0.195 ± 0.008 \\
+yolo11s & Clear-only & night-rain & 0.130 ± 0.011 & 0.108 ± 0.010 & 0.019 ± 0.012 & 0.176 ± 0.010 \\
+yolo11s & Clear-only & night-snow & 0.147 ± 0.009 & 0.119 ± 0.014 & 0.020 ± 0.005 & 0.204 ± 0.024 \\
+yolo11s & Synthetic twin & day-clear & 0.161 ± 0.004 & 0.044 ± 0.005 & 0.023 ± 0.005 & 0.113 ± 0.016 \\
+yolo11s & Synthetic twin & day-rain & 0.144 ± 0.002 & 0.066 ± 0.002 & 0.019 ± 0.003 & 0.154 ± 0.016 \\
+yolo11s & Synthetic twin & day-snow & 0.156 ± 0.005 & 0.102 ± 0.008 & 0.021 ± 0.006 & 0.166 ± 0.027 \\
+yolo11s & Synthetic twin & dusk-clear & 0.159 ± 0.007 & 0.075 ± 0.014 & 0.025 ± 0.002 & 0.144 ± 0.011 \\
+yolo11s & Synthetic twin & night-clear & 0.107 ± 0.005 & 0.122 ± 0.023 & 0.023 ± 0.002 & 0.209 ± 0.024 \\
+yolo11s & Synthetic twin & night-rain & 0.114 ± 0.001 & 0.131 ± 0.012 & 0.024 ± 0.012 & 0.215 ± 0.015 \\
+yolo11s & Synthetic twin & night-snow & 0.117 ± 0.016 & 0.135 ± 0.058 & 0.022 ± 0.002 & 0.197 ± 0.048 \\
+yolov10n & Real balanced & day-clear & 0.162 ± 0.015 & 0.062 ± 0.018 & 0.009 ± 0.001 & 0.163 ± 0.004 \\
+yolov10n & Real balanced & day-rain & 0.156 ± 0.015 & 0.083 ± 0.031 & 0.012 ± 0.001 & 0.156 ± 0.017 \\
+yolov10n & Real balanced & day-snow & 0.156 ± 0.015 & 0.091 ± 0.021 & 0.018 ± 0.002 & 0.188 ± 0.005 \\
+yolov10n & Real balanced & dusk-clear & 0.166 ± 0.015 & 0.075 ± 0.021 & 0.011 ± 0.003 & 0.151 ± 0.017 \\
+yolov10n & Real balanced & night-clear & 0.183 ± 0.013 & 0.069 ± 0.005 & 0.026 ± 0.005 & 0.183 ± 0.008 \\
+yolov10n & Real balanced & night-rain & 0.173 ± 0.020 & 0.091 ± 0.016 & 0.019 ± 0.005 & 0.186 ± 0.016 \\
+yolov10n & Real balanced & night-snow & 0.179 ± 0.010 & 0.157 ± 0.009 & 0.025 ± 0.007 & 0.221 ± 0.013 \\
+yolov10n & Clear-only & day-clear & 0.159 ± 0.007 & 0.049 ± 0.010 & 0.017 ± 0.002 & 0.117 ± 0.011 \\
+yolov10n & Clear-only & day-rain & 0.144 ± 0.004 & 0.061 ± 0.008 & 0.013 ± 0.001 & 0.145 ± 0.014 \\
+yolov10n & Clear-only & day-snow & 0.145 ± 0.008 & 0.091 ± 0.006 & 0.009 ± 0.001 & 0.136 ± 0.010 \\
+yolov10n & Clear-only & dusk-clear & 0.158 ± 0.004 & 0.066 ± 0.012 & 0.019 ± 0.005 & 0.137 ± 0.033 \\
+yolov10n & Clear-only & night-clear & 0.135 ± 0.009 & 0.089 ± 0.031 & 0.009 ± 0.001 & 0.171 ± 0.008 \\
+yolov10n & Clear-only & night-rain & 0.132 ± 0.009 & 0.132 ± 0.023 & 0.025 ± 0.007 & 0.223 ± 0.031 \\
+yolov10n & Clear-only & night-snow & 0.134 ± 0.010 & 0.171 ± 0.013 & 0.029 ± 0.003 & 0.214 ± 0.010 \\
+yolov10n & Synthetic twin & day-clear & 0.156 ± 0.008 & 0.047 ± 0.010 & 0.027 ± 0.006 & 0.103 ± 0.019 \\
+yolov10n & Synthetic twin & day-rain & 0.141 ± 0.006 & 0.082 ± 0.008 & 0.018 ± 0.005 & 0.169 ± 0.035 \\
+yolov10n & Synthetic twin & day-snow & 0.148 ± 0.007 & 0.099 ± 0.017 & 0.019 ± 0.006 & 0.159 ± 0.056 \\
+yolov10n & Synthetic twin & dusk-clear & 0.152 ± 0.012 & 0.066 ± 0.026 & 0.024 ± 0.007 & 0.128 ± 0.020 \\
+yolov10n & Synthetic twin & night-clear & 0.106 ± 0.009 & 0.132 ± 0.014 & 0.022 ± 0.000 & 0.224 ± 0.021 \\
+yolov10n & Synthetic twin & night-rain & 0.105 ± 0.010 & 0.124 ± 0.019 & 0.030 ± 0.004 & 0.236 ± 0.020 \\
+yolov10n & Synthetic twin & night-snow & 0.103 ± 0.016 & 0.162 ± 0.038 & 0.031 ± 0.006 & 0.229 ± 0.060 \\
+\bottomrule
+\end{tabular}
+\end{table}

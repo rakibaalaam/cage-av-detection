@@ -1,0 +1,68 @@
+{
+  "mode": "RUN",
+  "decisions": [
+    {
+      "model": "yolo11n",
+      "night_gain": true,
+      "day_clear_kept": false,
+      "n_primary": 4,
+      "delta_day_clear_points": [
+        -4.89,
+        -1.7
+      ],
+      "delta_adverse_points": [
+        -2.34,
+        3.78
+      ],
+      "synaug_minus_syn_day_clear_points": [
+        2.53,
+        2.42,
+        2.67,
+        2.47
+      ],
+      "reading": "SYN-AUG raised real adverse-condition recall over CLEAR in 1 of 4 primary tests (Holm p < 0.05; \u0394 adverse recall -2.3 to +3.8 points). Synthetic mixing helps, and the levelling-down finding applies to substitution (SYN) only."
+    },
+    {
+      "model": "yolov10n",
+      "night_gain": false,
+      "day_clear_kept": false,
+      "n_primary": 4,
+      "delta_day_clear_points": [
+        -3.97,
+        -1.51
+      ],
+      "delta_adverse_points": [
+        -1.51,
+        2.49
+      ],
+      "synaug_minus_syn_day_clear_points": [
+        2.94,
+        3.14,
+        1.49,
+        1.35
+      ],
+      "reading": "SYN-AUG raised adverse recall in none of the 4 primary tests (\u0394 -1.5 to +2.5 points), and its day-clear recall could not be shown to stay within 2 points of CLEAR (\u0394 -4.0 to -1.5). Neither reading of the protocol applies."
+    },
+    {
+      "model": "yolo11s",
+      "night_gain": false,
+      "day_clear_kept": false,
+      "n_primary": 4,
+      "delta_day_clear_points": [
+        -1.46,
+        -1.29
+      ],
+      "delta_adverse_points": [
+        -1.11,
+        3.12
+      ],
+      "synaug_minus_syn_day_clear_points": [
+        4.88,
+        4.57,
+        2.17,
+        1.98
+      ],
+      "reading": "SYN-AUG raised adverse recall in none of the 4 primary tests (\u0394 -1.1 to +3.1 points), and its day-clear recall could not be shown to stay within 2 points of CLEAR (\u0394 -1.5 to -1.3). Neither reading of the protocol applies."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "seed": 0,
+    "images": 6000,
+    "share_with_twin": 0.857,
+    "loads": 1500,
+    "twin_loads": 643,
+    "swap_rate": 0.4287,
+    "expected": 0.4285,
+    "z": 0.01,
+    "image_shapes": {
+      "(360, 640, 3)": 1500
+    }
+  },
+  {
+    "seed": 1,
+    "images": 6000,
+    "share_with_twin": 0.857,
+    "loads": 1500,
+    "twin_loads": 652,
+    "swap_rate": 0.4347,
+    "expected": 0.4285,
+    "z": 0.48,
+    "image_shapes": {
+      "(360, 640, 3)": 1500
+    }
+  },
+  {
+    "seed": 2,
+    "images": 6000,
+    "share_with_twin": 0.857,
+    "loads": 1500,
+    "twin_loads": 646,
+    "swap_rate": 0.4307,
+    "expected": 0.4285,
+    "z": 0.17,
+    "image_shapes": {
+      "(360, 640, 3)": 1500
+    }
+  }
+]

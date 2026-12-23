@@ -1,0 +1,45 @@
+{
+  "first_recorded_utc": "2026-12-23 11:18:25",
+  "protocol": {
+    "name": "CAGE post hoc sensitivity analyses (no training)",
+    "written": "2026-12-23, after the confirmatory PAPER results and the amendment-3 results were known (post hoc)",
+    "reason": "The paper's limitations list three re-estimates that were not run: covariates from box geometry alone, one operating threshold for all runs, and the RW-OB estimator without trimming or ridge penalty.",
+    "runs": "27 PAPER and 9 SYN-AUG runs: their cached test-set matching outputs (eval_cache, IoU 0.5)",
+    "variants": {
+      "geometry only": "covariates: class, log box area (cubic spline, five knots), class x log area, vertical position of the box bottom, horizontal offset, log aspect ratio, vertical position x log area; dropped: occlusion, truncation, crowding, scene type, occlusion x log area",
+      "fixed tau": "every run scored at one confidence threshold: 0.25 (Ultralytics default), 0.32 (median of the 27 confirmatory dev-set thresholds) and 0.50",
+      "untrimmed, unpenalised": "odds weights not trimmed (propensity clip [1e-4, 1 - 1e-4] and 1e-9 jitter of the published code kept); ridge penalty lambda = 0"
+    },
+    "fixed_taus": [
+      0.25,
+      0.32,
+      0.5
+    ],
+    "unchanged": [
+      "test objects and runs",
+      "image-cluster bootstrap resamples (B = 200, keyed by cell and resample)",
+      "mixed_test inference (bootstrap + between-seed variance, Welch-Satterthwaite df)",
+      "Holm per detector over 12 tests in the PAPER family and in the amendment-3 family",
+      "levelling split (delta day-clear recall reweighted, delta adverse recall)"
+    ],
+    "reported": [
+      "composition sign and CI in the 54 night rows",
+      "residual / raw gap in night-clear and night-rain",
+      "day-rain vehicle reversal",
+      "both contrast families with Holm p",
+      "levelling split and amendment-3 rules",
+      "agreement with the published residuals",
+      "effective sample size of the weights"
+    ]
+  },
+  "main_notebook_code_sha256": "be41409701e6564f23f5fff77074b52860559cdb97d0e87e4a544737b2d45b65",
+  "amendment3_notebook_code_sha256": "38bf4b1bb579047ecf1f7cd7de592dc968895d66c63fd6013ec8ffff6504df32",
+  "sessions": [
+    {
+      "utc": "2026-12-23 11:18:25"
+    },
+    {
+      "utc": "2026-12-23 11:20:45"
+    }
+  ]
+}

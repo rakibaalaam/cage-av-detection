@@ -1,0 +1,87 @@
+{
+  "first_recorded_utc": "2026-12-22 02:10:06",
+  "mode": "RUN",
+  "protocol": {
+    "name": "CAGE protocol amendment 3: SYN-AUG training regime",
+    "written": "2026-12-22, after the confirmatory PAPER run and before any SYN-AUG training",
+    "reason": "SYN replaces 5,142 of CLEAR's 6,000 clean images with synthetic copies, so its day-clear loss may come from losing clean images (substitution) rather than from the synthetic images. SYN-AUG keeps all 6,000 clean images and mixes in the same synthetic copies.",
+    "regime": {
+      "code": "SYNAUG",
+      "training_images": "CLEAR's 6,000 images per seed (design.json draws)",
+      "synthetic_images": "SYN's own twins (shards syn_s<seed>), 5,142 per seed, SYN's condition mix",
+      "mixing": "each training-image load (every mosaic tile) uses the twin with probability p; images without a twin are always clean",
+      "p": 0.5,
+      "expected_synthetic_share_of_loads": 0.4285,
+      "recipe": "TRAIN_HP, 30 epochs, batch 16, seeds 0-2, COCO-pretrained start, best dev-fitness checkpoint",
+      "detectors": "yolo11n, yolov10n, yolo11s in that order; yolo11n only if compute is short"
+    },
+    "analysis": {
+      "outcome": "per-object recall at IoU 0.5 at the dev-selected operating point",
+      "estimator": "reweighted Oaxaca-Blinder (RW-OB), as PAPER",
+      "bootstrap": "image-cluster, B = 200, the PAPER resamples (keyed by cell and resample number)",
+      "inference": "mixed_test: bootstrap variance + between-seed variance, t with Welch-Satterthwaite df",
+      "amendment_family": "per detector, Holm over 12 tests: residual contrasts SYNAUG-CLEAR, SYNAUG-SYN, BAL-SYNAUG x {person, vehicle} x {night-clear, night-rain}; other cells exploratory; the pre-specified PAPER family is unchanged",
+      "levelling_split": "per contrast: delta day-clear recall (reweighted) and delta adverse recall; Holm per detector over the 12 adverse-recall tests of the amendment family"
+    },
+    "decision_rules": [
+      "night gain: SYNAUG-CLEAR delta adverse recall > 0 with Holm p < 0.05 in at least one of 4 primary tests",
+      "day-clear kept: in all 4 primary tests the 95% CI of SYNAUG-CLEAR delta day-clear recall lies above -2 points",
+      "reading: night gain -> synthetic mixing raises real night recall, levelling down applies to substitution only; no night gain and day-clear kept -> photometric synthesis does not raise real night recall whether it replaces or is added to clean data; otherwise report the estimates without either reading"
+    ]
+  },
+  "main_notebook_code_sha256": "be41409701e6564f23f5fff77074b52860559cdb97d0e87e4a544737b2d45b65",
+  "sessions": [
+    {
+      "utc": "2026-12-22 02:10:06",
+      "detectors": [
+        "yolo11n",
+        "yolov10n",
+        "yolo11s"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "utc": "2026-12-22 06:16:00",
+      "detectors": [
+        "yolo11n",
+        "yolov10n",
+        "yolo11s"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "utc": "2026-12-22 11:13:37",
+      "detectors": [
+        "yolo11n",
+        "yolov10n",
+        "yolo11s"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "utc": "2026-12-22 12:37:38",
+      "detectors": [
+        "yolo11n",
+        "yolov10n",
+        "yolo11s"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

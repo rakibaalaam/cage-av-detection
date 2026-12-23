@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Detector complexity (unfused model at 640×640: leaf layers, parameters and GFLOPs, Ultralytics convention) and total training compute (Colab T4). For YOLOv10 the counts include the one-to-many head that is used only during training, so they exceed the published inference-model figures.}
+\label{tab:Tab02_model_complexity}
+\begin{tabular}{lrrrrr}
+\toprule
+model & layers & params\_M & GFLOPs@640 & weights\_MB & total\_train\_GPU\_h \\
+\midrule
+yolo11n & 182 & 2.606 & 6.571 & 5.227 & 7.148 \\
+yolov10n & 224 & 2.739 & 8.595 & 5.527 & 8.102 \\
+yolo11s & 181 & 9.429 & 21.673 & 18.268 & 8.815 \\
+\bottomrule
+\end{tabular}
+\end{table}

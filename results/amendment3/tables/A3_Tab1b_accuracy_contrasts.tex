@@ -1,0 +1,55 @@
+\begin{table}
+\caption{mAP@0.5 differences between regimes (points; Welch t interval over seeds, descriptive). The residual contrasts in A3_Tab2 are the amendment's tests.}
+\label{tab:A3_Tab1b_accuracy_contrasts}
+\begin{tabular}{lllrrrr}
+\toprule
+model & contrast & mAP@0.5 & Δ (points) & lo & hi & p (Welch, seeds) \\
+\midrule
+yolo11n & SYN-AUG − CLEAR & overall & -2.000 & -3.050 & -0.950 & 0.007 \\
+yolo11n & SYN-AUG − CLEAR & day-clear & -2.070 & -3.110 & -1.040 & 0.006 \\
+yolo11n & SYN-AUG − CLEAR & night-clear & -0.800 & -2.640 & 1.030 & 0.273 \\
+yolo11n & SYN-AUG − CLEAR & night-rain & 1.020 & -1.380 & 3.420 & 0.211 \\
+yolo11n & SYN-AUG − CLEAR & adverse mean & -0.970 & -2.170 & 0.230 & 0.089 \\
+yolo11n & SYN-AUG − SYN & overall & 2.860 & 1.970 & 3.760 & 0.004 \\
+yolo11n & SYN-AUG − SYN & day-clear & 3.020 & 1.970 & 4.070 & 0.003 \\
+yolo11n & SYN-AUG − SYN & night-clear & 2.210 & 0.930 & 3.480 & 0.014 \\
+yolo11n & SYN-AUG − SYN & night-rain & 2.210 & 1.700 & 2.720 & 0.002 \\
+yolo11n & SYN-AUG − SYN & adverse mean & 2.120 & 0.950 & 3.300 & 0.012 \\
+yolo11n & BAL − SYN-AUG & overall & 1.820 & 0.640 & 2.990 & 0.014 \\
+yolo11n & BAL − SYN-AUG & day-clear & -2.000 & -3.420 & -0.590 & 0.018 \\
+yolo11n & BAL − SYN-AUG & night-clear & 9.510 & 7.700 & 11.320 & 0.000 \\
+yolo11n & BAL − SYN-AUG & night-rain & 9.100 & 6.930 & 11.270 & 0.003 \\
+yolo11n & BAL − SYN-AUG & adverse mean & 5.390 & 4.170 & 6.620 & 0.000 \\
+yolov10n & SYN-AUG − CLEAR & overall & -1.700 & -2.560 & -0.850 & 0.007 \\
+yolov10n & SYN-AUG − CLEAR & day-clear & -2.110 & -2.860 & -1.370 & 0.002 \\
+yolov10n & SYN-AUG − CLEAR & night-clear & -1.000 & -3.490 & 1.500 & 0.313 \\
+yolov10n & SYN-AUG − CLEAR & night-rain & 2.600 & 1.650 & 3.550 & 0.005 \\
+yolov10n & SYN-AUG − CLEAR & adverse mean & -0.530 & -1.480 & 0.430 & 0.155 \\
+yolov10n & SYN-AUG − SYN & overall & 2.980 & 2.100 & 3.850 & 0.001 \\
+yolov10n & SYN-AUG − SYN & day-clear & 2.560 & 1.570 & 3.560 & 0.004 \\
+yolov10n & SYN-AUG − SYN & night-clear & 2.390 & -0.590 & 5.370 & 0.075 \\
+yolov10n & SYN-AUG − SYN & night-rain & 2.140 & 0.840 & 3.450 & 0.018 \\
+yolov10n & SYN-AUG − SYN & adverse mean & 2.360 & 1.480 & 3.230 & 0.003 \\
+yolov10n & BAL − SYN-AUG & overall & 1.530 & 0.540 & 2.510 & 0.013 \\
+yolov10n & BAL − SYN-AUG & day-clear & -2.070 & -3.200 & -0.940 & 0.010 \\
+yolov10n & BAL − SYN-AUG & night-clear & 9.290 & 6.350 & 12.230 & 0.005 \\
+yolov10n & BAL − SYN-AUG & night-rain & 9.290 & 6.810 & 11.760 & 0.004 \\
+yolov10n & BAL − SYN-AUG & adverse mean & 5.450 & 4.200 & 6.700 & 0.000 \\
+yolo11s & SYN-AUG − CLEAR & overall & -1.570 & -2.370 & -0.770 & 0.006 \\
+yolo11s & SYN-AUG − CLEAR & day-clear & -1.800 & -2.720 & -0.880 & 0.006 \\
+yolo11s & SYN-AUG − CLEAR & night-clear & -0.570 & -2.690 & 1.540 & 0.490 \\
+yolo11s & SYN-AUG − CLEAR & night-rain & 0.370 & -2.750 & 3.500 & 0.732 \\
+yolo11s & SYN-AUG − CLEAR & adverse mean & -0.940 & -1.600 & -0.270 & 0.018 \\
+yolo11s & SYN-AUG − SYN & overall & 2.900 & 2.210 & 3.590 & 0.001 \\
+yolo11s & SYN-AUG − SYN & day-clear & 2.830 & 1.700 & 3.970 & 0.003 \\
+yolo11s & SYN-AUG − SYN & night-clear & 2.720 & 1.000 & 4.450 & 0.017 \\
+yolo11s & SYN-AUG − SYN & night-rain & 3.000 & -0.110 & 6.100 & 0.055 \\
+yolo11s & SYN-AUG − SYN & adverse mean & 2.430 & 1.650 & 3.210 & 0.001 \\
+yolo11s & BAL − SYN-AUG & overall & 1.470 & 0.430 & 2.500 & 0.018 \\
+yolo11s & BAL − SYN-AUG & day-clear & -2.640 & -3.910 & -1.370 & 0.005 \\
+yolo11s & BAL − SYN-AUG & night-clear & 9.080 & 7.340 & 10.830 & 0.000 \\
+yolo11s & BAL − SYN-AUG & night-rain & 10.980 & 7.650 & 14.310 & 0.003 \\
+yolo11s & BAL − SYN-AUG & adverse mean & 6.110 & 4.840 & 7.380 & 0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}
